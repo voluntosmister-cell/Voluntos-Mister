@@ -170,7 +170,7 @@
       "image": "https://i.postimg.cc/FsJ1dC61/Sky-Sports-La-Liga-II.png",
       "userAgent": "http-user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/14.0.1 Mobile/15E148 Safari/605.1.15/Clipbox+/2.2.8",
       "referer": "https://streamtp99a.sbs",
-      "url": "https://la18hd.su/vivo/canales.php?stream=espnar",
+      "url": "https://la18hd.su/vivo/canales.php?stream=espndeportes",
       "embed": "",
       "isHost": "true"
               },  
@@ -312,19 +312,19 @@
 				"name": "LaLiga HyperMotion [1080]",
 				"info": "1",
 				"image": "https://i.postimg.cc/wv6pvcKC/La-Liga2-new.png",
-				"url": "acestream://3edf88aa2b038dca392977cde970660df00a5d36"
+				"url": "acestream://24cb256e44a1728897066048268e0d3d93ee7b75"
 				},
 				{
 				"name": "LaLiga HyperMotion [1080]",
 				"info": "2",
 				"image": "https://i.postimg.cc/wv6pvcKC/La-Liga2-new.png",
-				"url": "acestream://a19cada553b895e719796741d9d86785c986fce0"
+				"url": "acestream://0623294ea7e2b2eb1272ae8d83d3673afde9d3ca"
 				},
 				{
 				"name": "LaLiga HyperMotion [1080]",
 				"info": "3",
 				"image": "https://i.postimg.cc/wv6pvcKC/La-Liga2-new.png",
-				"url": "acestream://9743a3b8d01520ec383434fd829340c9d53a7077"
+				"url": "acestream://9a47390f1b83d71795f297b819ffe92bb6763663"
 				},
 				{
 				"name": "LaLiga HyperMotion [1080]",
@@ -347,13 +347,13 @@
 				"name": "LaLiga HyperMotion 2",
 				"info": "1",
 				"image": "https://i.postimg.cc/wv6pvcKC/La-Liga2-new.png",
-				"url": "acestream://cafdd40301fad92c6929960e98b1a6feefcf6f18"
+				"url": "acestream://a89a4093edce6487d2ab741f35ab2604a92a1f30"
 				},
 				{
 				"name": "LaLiga HyperMotion 2",
 				"info": "2",
 				"image": "https://i.postimg.cc/wv6pvcKC/La-Liga2-new.png",
-				"url": "acestream://a5b9d834ad92bfb80fe01bf89cc20bd68be199fb"
+				"url": "acestream://a100e72a4b20ba69df342c99b1f9106303240c97"
 				}
 			]
 		},
@@ -368,25 +368,25 @@
 				"name": "M. Liga de Campeones [1080] ",
 				"info": "1",
 				"image": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
-				"url": "acestream://e572a5178ff72eed7d1d751a18b4b3419699f370"
+				"url": "acestream://bdeb76d7c9578d928dc4ef639ea2d0fa993180b6"
 				},
 				{
 				"name": "M. Liga de Campeones [1080]",
 				"info": "2",
 				"image": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
-				"url": "acestream://c357860cefca4a77e9a1d319083752a5be627709"
+				"url": "acestream://db3c609301b0dff33ccbb8f46f1e71bdb58093c8"
 				},
 				{
 				"name": "M. Liga de Campeones [1080]",
 				"info": "3",
 				"image": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
-				"url": "acestream://68d1621b35cbabb84633b9fb82e81b03056ffe02"
+				"url": "acestream://1f0de44e02a173e86e17123f9cd162561f3227dd"
 				},
                 {
 				"name": "M. Liga de Campeones [1080]",
 				"info": "4",
 				"image": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
-				"url": "acestream://16b6e20bdf0553c2efacb74aa33d68b89ed8994c"
+				"url": "acestream://155e721b91d5570fa48bef36b964f4ae84207434"
 				},
 				{
 				"name": "M. Liga de Campeones [1080]",
@@ -412,7 +412,7 @@
 				"name": "M. Liga de Campeones 2 [1080]",
 				"info": "1",
 				"image": "https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png",
-				"url": "acestream://48303d6f56613aca4765b0a8368ac4caa7766701"
+				"url": "acestream://665b5d829c5ffda1c8d5f0faa1c2b13dd717b7b8"
 				},
 				{
 				"name": "M. Liga de Campeones 2 [1080]",
@@ -424,13 +424,13 @@
 				"name": "M. Liga de Campeones 2 [720]",
 				"info": "3",
 				"image": "https://i.postimg.cc/WbdGh9zM/Liga-de-Campeones-2-por-Movistar-Plus-2022-logo.png",
-				"url": "acestream://7984a4450c0e9e1584003ed58c0a2e95da20316a"
+				"url": "acestream://ac48e2c2212e9e8a5b9030cc1f915f4ec1d5e7ab"
 				},
 				{
 				"name": "M. Liga de Campeones 3 [1080]",
 				"info": "1",
 				"image": "https://i.postimg.cc/mZNhJ28M/CHAP2.png",
-				"url": "acestream://18e15efe081a4be4a7bf09eb8e5a23e10bd89473"
+				"url": "acestream://fc8b813cb70482fe05f149b9bebeb98703151af5"
 				},
 				{
 				"name": "M. Liga de Campeones 3 [1080]",
@@ -442,7 +442,7 @@
 				"name": "M. Liga de Campeones 3 [1080]",
 				"info": "3",
 				"image": "https://i.postimg.cc/mZNhJ28M/CHAP2.png",
-				"url": "acestream://0a0b5378b86ba925ee783e210609"
+				"url": "acestream://a664421a777362f72320cb1a10e64068c942b668"
 				},
 				{
 				"name": "M. Liga de Campeones 4 [1080]",
@@ -541,7 +541,7 @@
 				"name": "DAZN 1 [1080]",
 				"info": "1",
 				"image": "https://i.postimg.cc/mDVtN6TZ/dazn1.png",
-				"url": "acestream://6e79104b1f7e6445a2ba606bc66bebd1cca0e894"
+				"url": "acestream://31c1bd0e1042d57254cf7c23d4d691eadbd1abb9"
 				},
 				{
 				"name": "DAZN 1 [1080]",
@@ -591,13 +591,13 @@
 				"name": "DAZN F1 [1080]",
 				"info": "(2)",
 				"image": "https://i.postimg.cc/gcRrcDwT/DaznF1.png",
-				"url": "acestream://bbbd1b53d1ab40f0a289ed638784cca08a1439b2"
+				"url": "acestream://ce8aeff26f552143c31e4ef64f82b5a2fd56b661"
 				},
 				{
 				"name": "DAZN F1 [1080]",
 				"info": "(3)",
 				"image": "https://i.postimg.cc/gcRrcDwT/DaznF1.png",
-				"url": "acestream://4236714aa65e854f90bb6b710369bfb6e862cb23"
+				"url": "acestream://55ccb5be2bd7e5044c689d4defd05dc517a3b6da"
 				},
 				 {
                  "name": "DAZN F1 [1080]",
@@ -653,19 +653,19 @@
 				"name": "M #Vamos [1080]",
 				"info": "1",
 				"image": "https://i.postimg.cc/wBRc6GSG/vamos.png",
-				"url": "acestream://caa915f4f9dc9cd3a0eff5c2c02ed5a6a8476820" 
+				"url": "acestream://263ea49e3e9b59c0f3c66b8567719ba41089a92b" 
 				},
                {
 				"name": "M #Vamos [1080]",
 				"info": "2",
 				"image": "https://i.postimg.cc/wBRc6GSG/vamos.png",
-				"url": "acestream://9e5da99bac88a4a3ed200d3bdf260b683145ca57" 
+				"url": "acestream://263ea49e3e9b59c0f3c66b8567719ba41089a92b" 
 				},
 				{
 				"name": "M #Vamos 1080",
 				"info": "3",
 				"image": "https://i.postimg.cc/wBRc6GSG/vamos.png",
-				"url": "acestream://9311a4590f5966acbb77e4c2d13e1be17fd258b4"
+				"url": "acestream://0d1a7eb1d630e1760e69311ae8c6b3277d57fe9e"
 				},
                 {
         "name": "M #VAMOS",
