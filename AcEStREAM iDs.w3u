@@ -19,7 +19,7 @@
 				"name": "MOVISTAR PLUS + [1080] ",
 				"info":"1",
 				"image": "https://i.postimg.cc/FRkzqyqM/Logo-Movistar-Plus.png",
-				"url": "acestream://ad0e71b61c642f5586edaac5310f73243b28874e"
+				"url": "acestream://23b457d4c63c686f1b30589487e47343a1ed9225"
 				},
                 {
 				"name": "MOVISTAR PLUS + [1080]",
@@ -31,7 +31,7 @@
 				"name": "MOVISTAR PLUS + [1080]",
 				"info":"3",
 				"image": "https://i.postimg.cc/FRkzqyqM/Logo-Movistar-Plus.png",
-				"url": ""
+				"url": "acestream://67121cbb722b88ce4489717e9a87a26f60184ec9"
                 },
 
                {
@@ -200,13 +200,13 @@
 				"name": "DAZN LaLiga [1080P]",
 				"info": "1",
 				"image": "https://i.postimg.cc/HxsLWGGn/dazn-laliga-new.png",
-				"url": "acestream://f43ef903dc750610978b47df47a0cb389413fe61"
+				"url": "acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a"
 				},
 				{
 				"name": "DAZN LaLiga [1080]",
 				"info":"2",
 				"image": "https://i.postimg.cc/HxsLWGGn/dazn-laliga-new.png",
-				"url": "acestream://645dc3b0e135e5e0a354d81f7f6faaf32561700b"
+				"url": "acestream://dbc7248acd28774541173f6ed30cbd51d13e08be"
 				},
                {
 				"name": "DAZN LaLiga [1080]",
@@ -267,7 +267,7 @@
 				"name": "M+ LaLiga Tv [1080]",
 				"info": "3",
 				"image": "https://i.postimg.cc/W3pV5642/La-Liga-TV-por-Movistar-Plus-2023-Logo.png",
-				"url": "acestream://2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46"
+				"url": "acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7"
 				},
 				{
 				"name": "M+ LaLiga Tv [1080]",
@@ -318,7 +318,7 @@
 				"name": "LaLiga HyperMotion [1080]",
 				"info": "2",
 				"image": "https://i.postimg.cc/wv6pvcKC/La-Liga2-new.png",
-				"url": ""
+				"url": "acestream://568ac81baafba91dc9a28a7554a1dd790fdf0c0d"
 				},
 				{
 				"name": "LaLiga HyperMotion [1080]",
@@ -330,7 +330,7 @@
 				"name": "LaLiga HyperMotion [1080]",
 				"info": "4",
 				"image": "https://i.postimg.cc/wv6pvcKC/La-Liga2-new.png",
-				"url": ""
+				"url": "acestream://ba3c50834062895723a4d4cb0271c60fc027b94f"
 				},
                {
      "name": "LaLiga HyperMotion (1080) ",
@@ -374,19 +374,19 @@
 				"name": "M. Liga de Campeones [1080]",
 				"info": "2",
 				"image": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
-				"url": "acestream://567cfd867ccb1f07fe8d65e415841e3b32180af5"
+				"url": "acestream://98d6e1ceca94e76521035953d6d7486e8d3b33c7"
 				},
 				{
 				"name": "M. Liga de Campeones [1080]",
 				"info": "3",
 				"image": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
-				"url": "acestream://567cfd867ccb1f07fe8d65e415841e3b32180af5"
+				"url": "acestream://5ff2b3e747cab7934d96df3f60e91703596130b0"
 				},
                 {
 				"name": "M. Liga de Campeones [1080]",
 				"info": "4",
 				"image": "https://i.postimg.cc/TY47pLc4/Liga-de-Campeones-por-Movistar-Plus-2022-logo.png",
-				"url": "acestream://a04015db1c03bf7b0f58702fb253da3c3f375f65"
+				"url": "acestream://e572a5178ff72eed7d1d751a18b4b3419699f370"
 				},
 				{
 				"name": "M. Liga de Campeones [1080]",
@@ -653,7 +653,7 @@
 				"name": "M #Vamos [1080]",
 				"info": "1",
 				"image": "https://i.postimg.cc/wBRc6GSG/vamos.png",
-				"url": "acestream://d1a9a189464dcfe3db3677444e4992397d90dd91" 
+				"url": "acestream://e88d527a51ec7de63cc9383f16ff4fd94dde2de5" 
 				},
                {
 				"name": "M #Vamos [1080]",
